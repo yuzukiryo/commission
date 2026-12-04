@@ -446,6 +446,16 @@
     <div id="messageOnlySection" style="display:none;" class="section">
       <div class="section-title">03 &nbsp; メッセージ <span class="en">/ Message</span></div>
       <div class="field">
+        <div id="noSolicitationNote" style="display:none;margin-bottom:12px;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:12px;color:var(--text-muted);line-height:1.8;">
+          ご相談の際は、以下をお書き添えいただけるとスムーズです。<br>
+          ・ご依頼・ご相談の内容<br>
+          ・報酬や条件（決まっている場合）<br>
+          ・期間・納期の目安<br>
+          ・会社名・所属（法人・団体の場合）<br>
+          <br>
+          ※ セミナー・講座・情報商材などの勧誘・営業はお受けしていません。<br>
+          <span style="font-size:11px;">Solicitations for seminars, courses, or info products will not be accepted.</span>
+        </div>
         <label class="field-label"><span class="ja">メッセージ <span class="req">*</span></span><span class="en">Your Message</span></label>
         <textarea name="message_only" id="messageOnlyText" style="min-height:180px" placeholder="ご自由にどうぞ / Feel free to write anything"></textarea>
       </div>
@@ -1120,6 +1130,8 @@
       document.getElementById('sectionTermsAssistant').style.display = isAssistant ? '' : 'none';
       document.getElementById('messageOnlySection').style.display = (!isCommission && !isAssistant) ? '' : 'none';
       document.getElementById('assistantSection').style.display = isAssistant ? '' : 'none';
+      const noteEl = document.getElementById('noSolicitationNote');
+      if (noteEl) noteEl.style.display = (value === 'ご相談 / Inquiry') ? '' : 'none';
 
       document.getElementById('usageFields').style.display = isCommission ? '' : 'none';
 
