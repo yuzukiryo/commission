@@ -738,6 +738,31 @@
               <div class="qty-wrap" style="visibility:hidden"><input type="number" min="1" max="99" value="1"><span>体</span></div>
               <div class="pricing-price">要見積 / Quote</div>
             </div>
+            <div class="pricing-category">オプション / Add-ons</div>
+            <div class="pricing-item" data-price="3000" data-label="キャラクター追加（ミニキャラ）/ Extra Mini Character" onclick="toggleItem(this)">
+              <div class="pricing-check"></div>
+              <div class="pricing-name">キャラクター追加（ミニキャラ）<span class="en">Extra Mini Character</span><small>1体につき / per character</small></div>
+              <div class="qty-wrap"><input type="number" min="1" max="99" value="1" onclick="event.stopPropagation()" onchange="updateTotal()"><span>体</span></div>
+              <div class="pricing-price">+¥3,000</div>
+            </div>
+            <div class="pricing-item" data-price="500" data-label="表情差分 / Expression Variant" onclick="toggleItem(this)">
+              <div class="pricing-check"></div>
+              <div class="pricing-name">表情差分<span class="en">Expression Variant</span><small>1種につき / per expression</small></div>
+              <div class="qty-wrap"><input type="number" min="1" max="99" value="1" onclick="event.stopPropagation()" onchange="updateTotal()"><span>種</span></div>
+              <div class="pricing-price">+¥500</div>
+            </div>
+            <div class="pricing-item" data-price="0" data-label="キャラクターデザイン作成 / Character Design" onclick="toggleItem(this)">
+              <div class="pricing-check"></div>
+              <div class="pricing-name">キャラクターデザイン作成<span class="en">Character Design</span><small>ミニキャラ制作前にデザインから依頼する場合 / If you need a design before the chibi</small></div>
+              <div class="qty-wrap" style="visibility:hidden"><input type="number" min="1" max="99" value="1"><span>体</span></div>
+              <div class="pricing-price">+¥5,000〜</div>
+            </div>
+            <div class="pricing-item" data-price="3000" data-label="商用利用（グッズ・広告など）/ Commercial Use" onclick="toggleItem(this)">
+              <div class="pricing-check"></div>
+              <div class="pricing-name">商用利用（グッズ・広告など）<span class="en">Commercial Use — goods, ads, etc.</span><small>SNS・配信での使用は追加料金不要 / SNS &amp; streaming use is free</small></div>
+              <div class="qty-wrap" style="visibility:hidden"><input type="number" min="1" max="99" value="1"><span>件</span></div>
+              <div class="pricing-price">+¥3,000〜</div>
+            </div>
           </div>
         </div>
       </div>
