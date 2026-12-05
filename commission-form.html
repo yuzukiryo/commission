@@ -447,18 +447,6 @@
       <div class="section-title">03 &nbsp; メッセージ <span class="en">/ Message</span></div>
       <div class="field">
         <div id="noSolicitationNote" style="display:none;margin-bottom:12px;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:12px;color:var(--text-muted);line-height:1.8;">
-          ご相談の際は、以下をお書き添えいただけるとスムーズです。<br>
-          <span style="font-size:11px;"><em>Please include the following when reaching out:</em></span><br>
-          <br>
-          ・ご依頼・ご相談の内容<br>
-          <span style="font-size:11px;">　Details of your request or inquiry</span><br>
-          ・報酬や条件（決まっている場合）<br>
-          <span style="font-size:11px;">　Budget or conditions (if decided)</span><br>
-          ・期間・納期の目安<br>
-          <span style="font-size:11px;">　Estimated timeline or deadline</span><br>
-          ・会社名・所属（法人・団体の場合）<br>
-          <span style="font-size:11px;">　Company or organization (if applicable)</span><br>
-          <br>
           ※ セミナー・講座・情報商材などの勧誘・営業はお受けしていません。<br>
           <span style="font-size:11px;">Solicitations for seminars, courses, or info products will not be accepted.</span>
         </div>
@@ -1138,6 +1126,19 @@
       document.getElementById('assistantSection').style.display = isAssistant ? '' : 'none';
       const noteEl = document.getElementById('noSolicitationNote');
       if (noteEl) noteEl.style.display = (value === 'ご相談 / Inquiry') ? '' : 'none';
+      const msgTextarea = document.getElementById('messageOnlyText');
+      const inquiryTemplate = '【ご依頼・ご相談の内容 / Details of your request】\n\n\n【報酬や条件（決まっている場合）/ Budget or conditions (if decided)】\n\n\n【期間・納期の目安 / Estimated timeline or deadline】\n\n\n【会社名・所属（法人・団体の場合）/ Company or organization (if applicable)】\n';
+      if (msgTextarea) {
+        if (value === 'ご相談 / Inquiry') {
+          msgTextarea.placeholder = 'ご自由にどうぞ / Feel free to write anything';
+          if (!msgTextarea.value || msgTextarea.value === inquiryTemplate) {
+            msgTextarea.value = inquiryTemplate;
+          }
+        } else {
+          if (msgTextarea.value === inquiryTemplate) msgTextarea.value = '';
+          msgTextarea.placeholder = 'ご自由にどうぞ / Feel free to write anything';
+        }
+      }
 
       document.getElementById('usageFields').style.display = isCommission ? '' : 'none';
 
