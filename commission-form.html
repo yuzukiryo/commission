@@ -13,12 +13,13 @@
     --accent: #8b3a3a;
     --accent-muted: #d4a49a;
     --gold: #b8924a;
+    --gold-text: #7d5f26;
     --border: #c8bfb0;
     --text-muted: #6b5f52;
     --shadow: rgba(26,20,16,0.12);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--paper); color: var(--ink); font-family: 'Noto Serif JP', serif; min-height: 100vh; position: relative; overflow-x: hidden; }
+  body { font-size: 15px; background: var(--paper); color: var(--ink); font-family: 'Noto Serif JP', serif; min-height: 100vh; position: relative; overflow-x: hidden; }
   body::before { content: ''; position: fixed; inset: 0; background-image: repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(180,160,130,0.06) 28px, rgba(180,160,130,0.06) 29px), repeating-linear-gradient(90deg, transparent, transparent 28px, rgba(180,160,130,0.04) 28px, rgba(180,160,130,0.04) 29px); pointer-events: none; z-index: 0; }
   body::after { content: ''; position: fixed; inset: 16px; border: 1px solid var(--border); pointer-events: none; z-index: 10; }
   @media (max-width: 600px) { body::after { display: none; } }
@@ -42,13 +43,13 @@
     margin-bottom: 14px;
     text-align: center;
   }
-  .artist-intro .ja { font-size: 13.5px; line-height: 1.9; color: var(--ink); }
-  .artist-intro .en { font-family: 'DM Mono', monospace; font-size: 11.5px; color: var(--gold); margin-top: 6px; letter-spacing: 0.08em; }
+  .artist-intro .ja { font-size: 15px; line-height: 1.9; color: var(--ink); }
+  .artist-intro .en { font-family: 'DM Mono', monospace; font-size: 12.5px; color: var(--gold-text); margin-top: 6px; letter-spacing: 0.08em; }
 
-  .estimate-banner { background: #fff8f0; border: 1px solid var(--accent-muted); border-left: 4px solid var(--accent); padding: 16px 20px; font-size: 13px; line-height: 1.9; color: var(--ink); margin-bottom: 12px; }
+  .estimate-banner { background: #fff8f0; border: 1px solid var(--accent-muted); border-left: 4px solid var(--accent); padding: 16px 20px; font-size: 14.5px; line-height: 1.9; color: var(--ink); margin-bottom: 12px; }
   .estimate-banner strong { color: var(--accent); }
   .notice-box { background: var(--paper-dark); border: 1px solid var(--border); border-left: 3px solid var(--gold); padding: 16px 20px; font-size: 12.5px; line-height: 1.9; color: var(--text-muted); }
-  .notice-box .en { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gold); margin-top: 6px; display: block; }
+  .notice-box .en { font-family: 'DM Mono', monospace; font-size: 12.5px; color: var(--gold); margin-top: 6px; display: block; }
 
   /* Deadline notice */
   .deadline-notice {
@@ -60,19 +61,19 @@
     line-height: 1.9;
     color: var(--text-muted);
   }
-  .deadline-notice .en { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--text-muted); display: block; margin-top: 4px; }
+  .deadline-notice .en { font-family: 'DM Mono', monospace; font-size: 12.5px; color: var(--text-muted); display: block; margin-top: 4px; }
 
   .section { margin-bottom: 48px; }
-  .section-title { font-family: 'Shippori Mincho', serif; font-size: 13px; font-weight: 600; letter-spacing: 0.4em; color: var(--gold); display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
-  .section-title .en { font-size: 10px; letter-spacing: 0.2em; opacity: 0.8; }
+  .section-title { font-family: 'Shippori Mincho', serif; font-size: 15px; font-weight: 600; letter-spacing: 0.4em; color: var(--gold); display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+  .section-title .en { font-size: 12px; letter-spacing: 0.2em; opacity: 0.8; }
   .section-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, var(--border), transparent); }
 
   .field { margin-bottom: 22px; }
-  .field-label { display: block; font-size: 12px; letter-spacing: 0.15em; color: var(--text-muted); margin-bottom: 8px; font-family: 'Shippori Mincho', serif; }
+  .field-label { display: block; font-size: 14.5px; letter-spacing: 0.15em; color: var(--text-muted); margin-bottom: 8px; font-family: 'Shippori Mincho', serif; }
   .field-label .ja { display: block; }
-  .field-label .en { display: block; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.1em; color: var(--gold); margin-top: 2px; }
+  .field-label .en { display: block; font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.05em; color: var(--gold-text); margin-top: 2px; }
   .field-label .req { color: var(--accent); margin-left: 4px; }
-  input[type="text"], input[type="email"], input[type="date"], input[type="number"], select, textarea { width: 100%; background: #fff; border: 1px solid var(--border); border-bottom: 2px solid var(--border); padding: 12px 16px; font-family: 'Noto Serif JP', serif; font-size: 14px; color: var(--ink); outline: none; transition: border-color 0.2s, box-shadow 0.2s; appearance: none; -webkit-appearance: none; border-radius: 0; }
+  input[type="text"], input[type="email"], input[type="date"], input[type="number"], select, textarea { width: 100%; background: #fff; border: 1px solid var(--border); border-bottom: 2px solid var(--border); padding: 12px 16px; font-family: 'Noto Serif JP', serif; font-size: 16px; color: var(--ink); outline: none; transition: border-color 0.2s, box-shadow 0.2s; appearance: none; -webkit-appearance: none; border-radius: 0; }
   input:focus, select:focus, textarea:focus { border-color: var(--accent-muted); border-bottom-color: var(--accent); box-shadow: 0 2px 0 0 var(--accent), 0 4px 16px var(--shadow); }
   textarea { min-height: 130px; resize: vertical; line-height: 1.8; }
   .select-wrap { position: relative; }
@@ -82,7 +83,7 @@
   .custom-select { position: relative; }
   .custom-select-btn {
     width: 100%; background: #fff; border: 1px solid var(--border); border-bottom: 2px solid var(--border);
-    padding: 12px 40px 12px 16px; font-family: 'Noto Serif JP', serif; font-size: 14px; color: var(--ink);
+    padding: 12px 40px 12px 16px; font-family: 'Noto Serif JP', serif; font-size: 16px; color: var(--ink);
     cursor: pointer; text-align: left; position: relative; transition: border-color 0.2s;
   }
   .custom-select-btn::after { content: '▾'; position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--gold); font-size: 13px; }
@@ -95,7 +96,7 @@
   }
   .custom-select-list.open { display: block; }
   .custom-select-option {
-    padding: 13px 16px; font-size: 14px; cursor: pointer;
+    padding: 13px 16px; font-size: 15px; cursor: pointer;
     border-bottom: 1px solid var(--paper-dark); transition: background 0.1s;
   }
   .custom-select-option:last-child { border-bottom: none; }
@@ -104,9 +105,9 @@
   .custom-select input[type="hidden"] { display: none; }
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 
-  .policy-box { background: var(--paper-dark); border: 1px solid var(--border); padding: 20px 22px; font-size: 12.5px; line-height: 2; color: var(--text-muted); max-height: 200px; overflow-y: auto; margin-bottom: 12px; }
-  .policy-box h4 { font-family: 'Shippori Mincho', serif; font-size: 12px; letter-spacing: 0.3em; color: var(--accent); margin-bottom: 8px; margin-top: 16px; }
-  .policy-box h4 .en { font-size: 10px; opacity: 0.7; margin-left: 6px; }
+  .policy-box { background: var(--paper-dark); border: 1px solid var(--border); padding: 18px 20px; font-size: 14px; line-height: 1.9; color: var(--text-muted); margin-bottom: 12px; }
+  .policy-box h4 { font-family: 'Shippori Mincho', serif; font-size: 14px; letter-spacing: 0.3em; color: var(--accent); margin-bottom: 8px; margin-top: 16px; }
+  .policy-box h4 .en { font-size: 12px; opacity: 0.7; margin-left: 6px; }
   .policy-box h4:first-child { margin-top: 0; }
   .policy-box::-webkit-scrollbar { width: 4px; }
   .policy-box::-webkit-scrollbar-track { background: var(--border); }
@@ -114,41 +115,41 @@
 
   /* Pricing */
   .pricing-grid { display: grid; gap: 1px; background: var(--border); border: 1px solid var(--border); }
-  .pricing-category { background: var(--paper-dark); padding: 9px 16px; font-family: 'Shippori Mincho', serif; font-size: 11px; letter-spacing: 0.3em; color: var(--gold); }
+  .pricing-category { background: var(--paper-dark); padding: 9px 16px; font-family: 'Shippori Mincho', serif; font-size: 13px; letter-spacing: 0.3em; color: var(--gold); }
   .pricing-item { background: #fff; display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; padding: 13px 16px; gap: 14px; cursor: pointer; transition: background 0.15s; user-select: none; }
   .pricing-item:hover { background: #fdfaf5; }
   .pricing-item.selected { background: #fdf5f0; }
   .pricing-check { width: 18px; height: 18px; border: 1.5px solid var(--border); display: flex; align-items: center; justify-content: center; transition: all 0.15s; flex-shrink: 0; }
   .pricing-item.selected .pricing-check { background: var(--accent); border-color: var(--accent); color: #fff; }
-  .pricing-item.selected .pricing-check::after { content: '✓'; font-size: 11px; }
-  .pricing-name { font-size: 13px; color: var(--ink); line-height: 1.5; }
-  .pricing-name .en { font-family: 'DM Mono', monospace; font-size: 10.5px; color: var(--gold); display: block; margin-top: 2px; }
-  .pricing-name small { display: block; font-size: 11px; color: var(--text-muted); margin-top: 2px; }
-  .pricing-price { font-family: 'DM Mono', monospace; font-size: 13px; color: var(--accent); white-space: nowrap; text-align: right; }
+  .pricing-item.selected .pricing-check::after { content: '✓'; font-size: 12.5px; }
+  .pricing-name { font-size: 15px; color: var(--ink); line-height: 1.5; }
+  .pricing-name .en { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gold-text); display: block; margin-top: 2px; }
+  .pricing-name small { display: block; font-size: 12.5px; color: var(--text-muted); margin-top: 2px; }
+  .pricing-price { font-family: 'DM Mono', monospace; font-size: 14.5px; color: var(--accent); white-space: nowrap; text-align: right; }
   .qty-wrap { display: none; align-items: center; gap: 6px; }
   .pricing-item.selected .qty-wrap { display: flex; }
   .qty-wrap input[type="number"] { width: 56px; padding: 5px 8px; font-size: 13px; text-align: center; border: 1px solid var(--border); border-bottom: 2px solid var(--accent-muted); background: #fff; }
-  .qty-wrap span { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
+  .qty-wrap span { font-size: 12.5px; color: var(--text-muted); white-space: nowrap; }
 
   .selected-summary { display: none; padding: 14px 18px; background: #fff8f0; border: 1px solid var(--accent-muted); border-top: none; font-size: 12px; line-height: 2; color: var(--text-muted); }
-  .selected-summary .summary-title { font-family: 'Shippori Mincho', serif; font-size: 11px; letter-spacing: 0.3em; color: var(--accent); margin-bottom: 6px; }
+  .selected-summary .summary-title { font-family: 'Shippori Mincho', serif; font-size: 12.5px; letter-spacing: 0.3em; color: var(--accent); margin-bottom: 6px; }
   .selected-summary .summary-item::before { content: '✓ '; color: var(--accent); }
 
   .total-row { background: var(--paper-dark); display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border: 1px solid var(--border); border-top: 2px solid var(--gold); }
-  .total-label { font-family: 'Shippori Mincho', serif; font-size: 12px; letter-spacing: 0.2em; color: var(--text-muted); }
-  .total-label .en { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--gold); display: block; margin-top: 2px; }
-  .total-sub { font-size: 10.5px; color: var(--text-muted); margin-top: 3px; }
+  .total-label { font-family: 'Shippori Mincho', serif; font-size: 14px; letter-spacing: 0.2em; color: var(--text-muted); }
+  .total-label .en { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gold-text); display: block; margin-top: 2px; }
+  .total-sub { font-size: 12px; color: var(--text-muted); margin-top: 3px; }
   .total-amount { font-family: 'DM Mono', monospace; font-size: 20px; color: var(--accent); }
   .total-original { font-family: 'DM Mono', monospace; font-size: 13px; color: var(--text-muted); text-decoration: line-through; margin-right: 8px; }
 
-  .rush-note { margin-top: 12px; background: #fff8f0; border: 1px solid var(--accent-muted); border-left: 3px solid var(--accent); padding: 12px 16px; font-size: 12px; line-height: 1.8; color: var(--text-muted); }
+  .rush-note { margin-top: 12px; background: #fff8f0; border: 1px solid var(--accent-muted); border-left: 3px solid var(--accent); padding: 12px 16px; font-size: 13.5px; line-height: 1.8; color: var(--text-muted); }
   .rush-note strong { color: var(--accent); }
-  .rush-note .en { font-family: 'DM Mono', monospace; font-size: 11px; display: block; margin-top: 4px; }
+  .rush-note .en { font-family: 'DM Mono', monospace; font-size: 12.5px; display: block; margin-top: 4px; }
 
   /* Coupon */
   .coupon-wrap { margin-top: 16px; }
-  .coupon-label { font-family: 'Shippori Mincho', serif; font-size: 12px; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 8px; display: block; }
-  .coupon-label .en { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--gold); display: block; margin-top: 2px; }
+  .coupon-label { font-family: 'Shippori Mincho', serif; font-size: 14px; letter-spacing: 0.2em; color: var(--text-muted); margin-bottom: 8px; display: block; }
+  .coupon-label .en { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gold-text); display: block; margin-top: 2px; }
   .coupon-row { display: flex; gap: 8px; }
   .coupon-row input[type="text"] { flex: 1; text-transform: uppercase; letter-spacing: 0.1em; font-family: 'DM Mono', monospace; }
   .coupon-btn { background: var(--ink); color: #fff; border: none; padding: 0 20px; font-family: 'Shippori Mincho', serif; font-size: 13px; letter-spacing: 0.2em; cursor: pointer; white-space: nowrap; transition: background 0.2s; flex-shrink: 0; }
@@ -158,14 +159,14 @@
   .coupon-result.error { background: #fff0f0; border: 1px solid var(--accent-muted); color: var(--accent); display: block; }
 
   .check-group, .radio-group { display: flex; flex-direction: column; gap: 10px; }
-  .check-item, .radio-item { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 13.5px; line-height: 1.6; }
+  .check-item, .radio-item { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 15px; line-height: 1.6; }
   .check-item input, .radio-item input { width: auto; margin-top: 3px; accent-color: var(--accent); flex-shrink: 0; }
-  .check-item .en, .radio-item .en { font-family: 'DM Mono', monospace; font-size: 10.5px; color: var(--gold); display: block; }
+  .check-item .en, .radio-item .en { font-family: 'DM Mono', monospace; font-size: 12px; color: var(--gold-text); display: block; }
 
   .consent-block { background: #fff; border: 1px solid var(--border); padding: 18px 20px; display: flex; align-items: flex-start; gap: 14px; cursor: pointer; transition: background 0.15s; }
   .consent-block:hover { background: #fdfaf5; }
   .consent-block input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--accent); margin-top: 2px; flex-shrink: 0; cursor: pointer; }
-  .consent-text { font-size: 12.5px; line-height: 1.9; color: var(--text-muted); }
+  .consent-text { font-size: 14px; line-height: 1.9; color: var(--text-muted); }
 
   .file-drop { border: 2px dashed var(--border); padding: 32px 20px; text-align: center; background: #fff; cursor: pointer; transition: border-color 0.2s, background 0.2s; position: relative; }
   .file-drop:hover, .file-drop.drag-over { border-color: var(--accent-muted); background: #fdf8f5; }
@@ -174,7 +175,7 @@
   .file-drop-text { font-size: 13px; color: var(--text-muted); line-height: 1.7; }
   .file-drop-text strong { color: var(--accent); display: block; margin-bottom: 4px; font-family: 'Shippori Mincho', serif; letter-spacing: 0.1em; }
   .file-list { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .file-tag { background: var(--paper-dark); border: 1px solid var(--border); padding: 4px 10px; font-size: 11px; font-family: 'DM Mono', monospace; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+  .file-tag { background: var(--paper-dark); border: 1px solid var(--border); padding: 4px 10px; font-size: 12.5px; font-family: 'DM Mono', monospace; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
   .file-tag button { background: none; border: none; cursor: pointer; color: var(--accent); font-size: 13px; padding: 0; line-height: 1; }
 
   .submit-area { text-align: center; margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--border); }
@@ -182,19 +183,19 @@
   .submit-btn { display: inline-block; background: var(--accent); color: #fff; border: none; padding: 18px 64px; font-family: 'Shippori Mincho', serif; font-size: 14px; letter-spacing: 0.4em; cursor: pointer; transition: background 0.2s, transform 0.1s; box-shadow: 4px 4px 0 var(--ink); }
   .submit-btn:hover { background: #722f2f; transform: translate(-1px,-1px); box-shadow: 5px 5px 0 var(--ink); }
   .submit-btn:active { transform: translate(2px,2px); box-shadow: 2px 2px 0 var(--ink); }
-  .submit-note { margin-top: 16px; font-size: 11.5px; color: var(--text-muted); letter-spacing: 0.05em; line-height: 1.8; }
+  .submit-note { margin-top: 16px; font-size: 13px; color: var(--text-muted); letter-spacing: 0.05em; line-height: 1.8; }
 
   /* 確認画面 */
   .confirm-overlay { display: none; position: fixed; inset: 0; background: rgba(245,240,232,0.98); z-index: 90; overflow-y: auto; padding: 40px 20px; }
   .confirm-overlay.show { display: block; }
   .confirm-inner { max-width: 680px; margin: 0 auto; }
   .confirm-inner h2 { font-family: 'Shippori Mincho', serif; font-size: 22px; letter-spacing: 0.3em; color: var(--ink); text-align: center; margin-bottom: 6px; }
-  .confirm-inner .confirm-sub { text-align: center; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--gold); margin-bottom: 28px; }
+  .confirm-inner .confirm-sub { text-align: center; font-family: 'DM Mono', monospace; font-size: 12.5px; color: var(--gold); margin-bottom: 28px; }
   .confirm-table { width: 100%; border-collapse: collapse; margin-bottom: 28px; }
   .confirm-table tr { border-bottom: 1px solid var(--border); }
   .confirm-table tr:last-child { border-bottom: none; }
-  .confirm-table th { width: 38%; background: var(--paper-dark); padding: 12px 14px; font-family: 'Shippori Mincho', serif; font-size: 12px; letter-spacing: 0.15em; color: var(--text-muted); text-align: left; vertical-align: top; }
-  .confirm-table td { padding: 12px 14px; font-size: 13px; color: var(--ink); line-height: 1.8; vertical-align: top; white-space: pre-wrap; word-break: break-all; }
+  .confirm-table th { width: 38%; background: var(--paper-dark); padding: 12px 14px; font-family: 'Shippori Mincho', serif; font-size: 13.5px; letter-spacing: 0.15em; color: var(--text-muted); text-align: left; vertical-align: top; }
+  .confirm-table td { padding: 12px 14px; font-size: 14.5px; color: var(--ink); line-height: 1.8; vertical-align: top; white-space: pre-wrap; word-break: break-all; }
   .confirm-total { background: var(--paper-dark); border: 1px solid var(--border); border-top: 2px solid var(--gold); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
   .confirm-total-label { font-family: 'Shippori Mincho', serif; font-size: 12px; letter-spacing: 0.2em; color: var(--text-muted); }
   .confirm-total-amount { font-family: 'DM Mono', monospace; font-size: 22px; color: var(--accent); }
@@ -237,7 +238,7 @@
   .lightbox-close { position: absolute; top: 20px; right: 24px; color: #fff; font-size: 28px; cursor: pointer; background: none; border: none; line-height: 1; }
   .lightbox-caption { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); color: #fff; font-size: 13px; letter-spacing: 0.1em; text-align: center; white-space: nowrap; }
   .lightbox-caption .en { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--gold); display: block; margin-top: 4px; }
-  .gallery-note { font-size: 11.5px; color: var(--text-muted); line-height: 1.8; margin-top: 10px; font-family: 'DM Mono', monospace; letter-spacing: 0.05em; }
+  .gallery-note { font-size: 13px; color: var(--text-muted); line-height: 1.8; margin-top: 10px; font-family: 'DM Mono', monospace; letter-spacing: 0.05em; }
   @media (max-width: 600px) {
     .gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
   }
@@ -267,22 +268,12 @@
     </div>
 
     <div class="estimate-banner">
-      📋 このフォームは<strong>お見積もり・ご相談専用</strong>です。 / <em>This form is for estimates &amp; inquiries only.</em><br>
-      送信いただいた内容をもとに、正式なお見積もりをご提示してからご依頼確定となります。<strong>送信のみでは依頼確定・お支払いは発生しません。</strong><br>
-      <span style="font-family:'DM Mono',monospace;font-size:11px;color:var(--accent)">Submitting this form does not confirm your order or trigger any payment.</span>
-    </div>
-
-    <div class="notice-box">
-      フォーム送信後、<strong>3営業日以内</strong>にご連絡いたします。連絡がない場合は恐れ入りますが再度ご送信をお願いいたします。<br>
-      <strong>法人・プロジェクト案件のご相談は、ご用件で「ご相談 / Inquiry」をお選びのうえ、詳細をご記入ください。</strong><br>
-      💳 お支払いはPayPalにて承ります。詳細は見積もりご連絡時にお伝えします。
-      <span class="en">I will reply within 3 business days. For corporate or project inquiries, please select "Inquiry" below.<br>Payments are processed via PayPal. Details will be provided upon quote confirmation.</span>
-    </div>
-
-    <!-- 納期注意 -->
-    <div class="deadline-notice">
-      ⏰ 平日は本業があるため、納期を多めにいただく場合がございます。あらかじめご了承ください。
-      <span class="en">As I work a day job on weekdays, turnaround times may be longer than expected. Thank you for your understanding.</span>
+      📋 <strong>お見積もり・ご相談専用のフォーム</strong>です。<strong>送信だけでは、ご依頼の確定・お支払いは発生しません。</strong><br>
+      ・<strong>3営業日以内</strong>にご連絡します（届かない場合は、お手数ですが再送をお願いします）<br>
+      ・お支払いはPayPal。詳細はお見積もりのご連絡時にお伝えします<br>
+      ・平日は本業があるため、納期に余裕をいただく場合があります<br>
+      ・法人・プロジェクト案件は、ご用件で「ご相談」をお選びください<br>
+      <span style="font-family:'DM Mono',monospace;font-size:12.5px;color:var(--accent);display:block;margin-top:6px;line-height:1.8">For estimates &amp; inquiries only — submitting does not confirm an order or trigger payment. I reply within 3 business days (please resend if you hear nothing). Payment via PayPal. Turnaround may be longer on weekdays (day job). For corporate / project work, choose "Inquiry".</span>
     </div>
 
   </header>
@@ -393,27 +384,20 @@
       <div class="field">
         <div class="policy-box">
           <h4>COMMISSION について <span class="en">/ About Commissions</span></h4>
-          ・コミッションのリクエストは<strong>一次創作のみ</strong>お受けしております。二次創作・夢絵・自己投影はお受けできません。ファースナ・OC はお気軽にどうぞ。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Original characters &amp; fursonas welcome. Fan art / self-insert art is not accepted.</span><br>
-          ・成人向け（R-18）コンテンツはお受けしていません。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· No NSFW content.</span><br>
-          ・実績公開不可のリクエストはお受けできません。制作物はポートフォリオ・SNSに掲載する場合があります。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Finished works may be posted to my portfolio and SNS.</span><br>
-          ・商用利用の場合は別途料金が必要となります。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Commercial use requires an additional fee.</span>
-          <h4>禁止事項 <span class="en">/ Prohibited Uses</span></h4>
-          ・許可のない商用利用 ／ 悪質な編集・無断転載・自作発言 ／ AI学習への利用<br>
-          ・NFT・AI学習目的でのデータ提供<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Unauthorized commercial use / redistribution / claiming as your own / AI training / NFT use — all strictly prohibited.</span>
-          <h4>イラストの利用について <span class="en">/ Usage Guidelines</span></h4>
-          ✅ 個人での保存・鑑賞 ／ 公開しない模写 ／ クレジット表記を伴う引用<br>
-          ❌ 営利目的での転載 ／ 改変・トレース・自作発言 ／ 無断でのグッズ制作・販売<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">✅ Personal use / private study / sharing with credit &nbsp; ❌ Commercial repost / tracing / unauthorized merch</span><br><br>
-          ⚠ 公開しているイラストはフリー素材ではありません。/ My artwork is NOT free to use.
+          ・<strong>一次創作のみ</strong>。ファースナ・OCは歓迎、二次創作・夢絵・自己投影は不可<br>
+          ・成人向け（R-18）は不可<br>
+          ・制作物はポートフォリオ・SNSに掲載する場合があります（掲載不可の依頼は不可）<br>
+          ・商用利用は別途料金<br>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px;display:block;line-height:1.8">Original characters &amp; fursonas welcome (no fan art / self-insert). No NSFW. Finished works may be posted to my portfolio &amp; SNS. Commercial use costs extra.</span>
+          <h4>禁止事項 <span class="en">/ Prohibited</span></h4>
+          ・無断転載・改変・トレース・自作発言 ／ 許可のない商用利用・グッズ制作 ／ AI学習・NFTへの利用<br>
+          ・個人での保存・鑑賞、公開しない模写、クレジット付きの引用はOKです<br>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px;display:block;line-height:1.8">No reposting / editing / tracing / claiming as your own, no unauthorized commercial use or merch, no AI training / NFT use. Personal viewing, private study and sharing with credit are fine.</span>
+          <strong>⚠ 公開しているイラストはフリー素材ではありません。</strong> / My artwork is NOT free to use.
         </div>
         <label class="consent-block">
           <input type="checkbox" name="agree_caution" required>
-          <span class="consent-text">注意事項・禁止事項を確認し、同意します。<br><span style="font-family:'DM Mono',monospace;font-size:11px">I have read and agree to the terms above.</span></span>
+          <span class="consent-text">注意事項・禁止事項を確認し、同意します。<br><span style="font-family:'DM Mono',monospace;font-size:12.5px">I have read and agree to the terms above.</span></span>
         </label>
       </div>
     </div>
@@ -425,21 +409,21 @@
         <div class="policy-box">
           <h4>漫画アシスタント業務について <span class="en">/ Manga Assistant Work</span></h4>
           ・未公開作品・制作途中の原稿など、<strong>秘密保持が必要な案件もご相談いただけます。</strong><br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Projects requiring confidentiality (unpublished works, manuscripts in progress) are welcome.</span><br>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">· Projects requiring confidentiality (unpublished works, manuscripts in progress) are welcome.</span><br>
           ・原稿や制作資料の取り扱い、秘密保持、実績公開の可否については、<strong>作業開始前に確認・合意いたします。</strong><br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Handling of materials, confidentiality terms, and portfolio use will be agreed upon before work begins.</span><br>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">· Handling of materials, confidentiality terms, and portfolio use will be agreed upon before work begins.</span><br>
           ・許可のない作品については、ポートフォリオ・SNSへ無断掲載いたしません。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Works without permission will not be posted to my portfolio or SNS.</span>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">· Works without permission will not be posted to my portfolio or SNS.</span>
           <h4>料金について <span class="en">/ Pricing</span></h4>
           ・料金の目安は、下の「漫画アシスタント業務」欄をご確認ください。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Please refer to the pricing guide in the Manga Assistant Work section below.</span>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">· Please refer to the pricing guide in the Manga Assistant Work section below.</span>
           <h4>禁止事項 <span class="en">/ Prohibited Uses</span></h4>
           ・納品データの無断転用・無断配布・AI学習への利用<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">· Unauthorized redistribution of deliverables / AI training use — strictly prohibited.</span>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">· Unauthorized redistribution of deliverables / AI training use — strictly prohibited.</span>
         </div>
         <label class="consent-block">
           <input type="checkbox" name="agree_caution" required>
-          <span class="consent-text">注意事項を確認し、同意します。<br><span style="font-family:'DM Mono',monospace;font-size:11px">I have read and agree to the terms above.</span></span>
+          <span class="consent-text">注意事項を確認し、同意します。<br><span style="font-family:'DM Mono',monospace;font-size:12.5px">I have read and agree to the terms above.</span></span>
         </label>
       </div>
     </div>
@@ -448,9 +432,9 @@
     <div id="messageOnlySection" style="display:none;" class="section">
       <div class="section-title">03 &nbsp; メッセージ <span class="en">/ Message</span></div>
       <div class="field">
-        <div id="noSolicitationNote" style="display:none;margin-bottom:12px;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:12px;color:var(--text-muted);line-height:1.8;">
+        <div id="noSolicitationNote" style="display:none;margin-bottom:12px;padding:10px 14px;background:var(--surface);border:1px solid var(--border);border-radius:8px;font-size:13.5px;color:var(--text-muted);line-height:1.8;">
           ※ セミナー・講座・情報商材などの勧誘・営業はお受けしていません。<br>
-          <span style="font-size:11px;">Solicitations for seminars, courses, or info products will not be accepted.</span>
+          <span style="font-size:12.5px;">Solicitations for seminars, courses, or info products will not be accepted.</span>
         </div>
         <label class="field-label"><span class="ja">メッセージ <span class="req">*</span></span><span class="en">Your Message</span></label>
         <textarea name="message_only" id="messageOnlyText" style="min-height:180px" placeholder="ご自由にどうぞ / Feel free to write anything"></textarea>
@@ -463,37 +447,37 @@
       <div style="background:#fff8f0;border:1px solid var(--accent-muted);border-left:3px solid var(--accent);padding:14px 16px;font-size:13px;line-height:1.9;color:var(--text-muted);margin-bottom:20px;">
         <strong style="font-size:13px;color:var(--accent);">漫画制作サポートのご依頼・お見積もり</strong><br>
         ベタ塗り・トーン貼り・背景制作・文字入れ・効果線などの仕上げ作業を承っております。単発〜継続案件、個人制作・同人誌・Web漫画など用途に合わせて柔軟に対応いたします。<br>
-        <span style="font-family:'DM Mono',monospace;font-size:11px;">Offering manga finishing work including flatting, tone, backgrounds, and effects. Open to both one-time and ongoing projects.</span><br><br>
-        <strong style="font-size:12px;">使用ソフト / Software:</strong> Procreate・アイビスペイント（ibisPaint）・CLIP STUDIO PAINT<br>
-        <span style="font-size:12px;color:var(--text-muted);">上記以外のソフトについても、作業内容・ファイル形式を確認のうえご相談いたします。</span>
+        <span style="font-family:'DM Mono',monospace;font-size:12.5px;">Offering manga finishing work including flatting, tone, backgrounds, and effects. Open to both one-time and ongoing projects.</span><br><br>
+        <strong style="font-size:13.5px;">使用ソフト / Software:</strong> Procreate・アイビスペイント（ibisPaint）・CLIP STUDIO PAINT<br>
+        <span style="font-size:13.5px;color:var(--text-muted);">上記以外のソフトについても、作業内容・ファイル形式を確認のうえご相談いたします。</span>
       </div>
 
       <div style="background:var(--paper-dark);border:1px solid var(--border);border-top:2px solid var(--gold);padding:16px 18px;margin-bottom:20px;font-size:13px;line-height:2;">
-        <strong style="font-family:'Shippori Mincho',serif;font-size:12px;letter-spacing:0.3em;color:var(--gold);">料金の目安 / Pricing Guide</strong><br>
+        <strong style="font-family:'Shippori Mincho',serif;font-size:13.5px;letter-spacing:0.3em;color:var(--gold);">料金の目安 / Pricing Guide</strong><br>
         <table style="width:100%;border-collapse:collapse;margin-top:10px;margin-bottom:8px;">
           <tr style="border-bottom:1px solid var(--border);">
-            <td style="padding:6px 8px;color:var(--text-muted);font-size:12px;">ベタ塗り / Flatting <span style="font-size:11px;">1ページ</span></td>
+            <td style="padding:6px 8px;color:var(--text-muted);font-size:13.5px;">ベタ塗り / Flatting <span style="font-size:12.5px;">1ページ</span></td>
             <td style="padding:6px 8px;text-align:right;font-family:'DM Mono',monospace;font-size:13px;color:var(--accent);white-space:nowrap;"><strong>+1,000円</strong></td>
           </tr>
           <tr style="border-bottom:1px solid var(--border);">
-            <td style="padding:6px 8px;color:var(--text-muted);font-size:12px;">トーン貼り・仕上げ / Screen Tones &amp; Finishing <span style="font-size:11px;">1ページ</span></td>
+            <td style="padding:6px 8px;color:var(--text-muted);font-size:13.5px;">トーン貼り・仕上げ / Screen Tones &amp; Finishing <span style="font-size:12.5px;">1ページ</span></td>
             <td style="padding:6px 8px;text-align:right;font-family:'DM Mono',monospace;font-size:13px;color:var(--accent);white-space:nowrap;"><strong>+1,500円</strong></td>
           </tr>
           <tr style="border-bottom:1px solid var(--border);">
-            <td style="padding:6px 8px;color:var(--text-muted);font-size:12px;">描き文字の補助 / Handwritten Text <span style="font-size:11px;">1ページ</span></td>
+            <td style="padding:6px 8px;color:var(--text-muted);font-size:13.5px;">描き文字の補助 / Handwritten Text <span style="font-size:12.5px;">1ページ</span></td>
             <td style="padding:6px 8px;text-align:right;font-family:'DM Mono',monospace;font-size:13px;color:var(--accent);white-space:nowrap;"><strong>+1,000円</strong></td>
           </tr>
           <tr style="border-bottom:1px solid var(--border);">
-            <td style="padding:6px 8px;color:var(--text-muted);font-size:12px;">背景制作 / Backgrounds <span style="font-size:11px;">1コマ（要相談）</span></td>
+            <td style="padding:6px 8px;color:var(--text-muted);font-size:13.5px;">背景制作 / Backgrounds <span style="font-size:12.5px;">1コマ（要相談）</span></td>
             <td style="padding:6px 8px;text-align:right;font-family:'DM Mono',monospace;font-size:13px;color:var(--accent);white-space:nowrap;"><strong>+3,000円〜</strong></td>
           </tr>
           <tr>
-            <td style="padding:6px 8px;color:var(--text-muted);font-size:12px;">短納期対応 / Rush Delivery</td>
+            <td style="padding:6px 8px;color:var(--text-muted);font-size:13.5px;">短納期対応 / Rush Delivery</td>
             <td style="padding:6px 8px;text-align:right;font-family:'DM Mono',monospace;font-size:13px;color:var(--accent);white-space:nowrap;"><strong>+2,000円〜</strong></td>
           </tr>
         </table>
-        <div style="border-top:1px solid var(--border);padding-top:8px;font-size:12px;">最低受注金額：<strong style="color:var(--accent);">3,000円</strong></div>
-        <div style="font-size:11px;color:var(--text-muted);margin-top:6px;font-family:'DM Mono',monospace;line-height:1.7;">※ 料金は作業量・描き込み量・原稿の状態などによって変動します。<br>※ 上記は目安です。実際の料金は原稿・作業範囲を確認のうえお見積もりいたします。<br>※ 複雑な作業・追加修正・短納期には追加料金が発生する場合があります。</div>
+        <div style="border-top:1px solid var(--border);padding-top:8px;font-size:13.5px;">最低受注金額：<strong style="color:var(--accent);">3,000円</strong></div>
+        <div style="font-size:12.5px;color:var(--text-muted);margin-top:6px;font-family:'DM Mono',monospace;line-height:1.7;">※ 料金は作業量・描き込み量・原稿の状態などによって変動します。<br>※ 上記は目安です。実際の料金は原稿・作業範囲を確認のうえお見積もりいたします。<br>※ 複雑な作業・追加修正・短納期には追加料金が発生する場合があります。</div>
       </div>
 
       <div class="field">
@@ -578,11 +562,11 @@
         <div class="coupon-result" id="assistCouponResult"></div>
       </div>
 
-      <div style="background:#fff8f0;border:1px solid var(--accent-muted);border-left:3px solid var(--accent);padding:12px 16px;font-size:12px;line-height:1.8;color:var(--text-muted);margin-top:8px;">
+      <div style="background:#fff8f0;border:1px solid var(--accent-muted);border-left:3px solid var(--accent);padding:12px 16px;font-size:13.5px;line-height:1.8;color:var(--text-muted);margin-top:8px;">
         ※ 作業内容・納期・報酬については、事前にご相談・合意のうえで制作を開始いたします。<br>
         ※ 使用ソフトやファイル形式によっては対応できない場合がございます。<br>
         ※ フォームの送信時点では、ご依頼の確定とはなりません。<br>
-        <span style="font-family:'DM Mono',monospace;font-size:11px;">Submission does not confirm the order. Details will be discussed before work begins.</span>
+        <span style="font-family:'DM Mono',monospace;font-size:12.5px;">Submission does not confirm the order. Details will be discussed before work begins.</span>
       </div>
     </div>
 
@@ -816,12 +800,12 @@
             </div>
           </div>
           <div style="background:#fff8f0;border:1px solid var(--accent-muted);border-left:3px solid var(--accent);padding:14px 18px;font-size:13px;line-height:1.9;color:var(--text-muted);margin-top:12px;">
-            <strong style="color:var(--text);font-size:12px;letter-spacing:0.05em;">修正・追加作業について / Revision Policy</strong><br>
+            <strong style="color:var(--text);font-size:13.5px;letter-spacing:0.05em;">修正・追加作業について / Revision Policy</strong><br>
             ・ネーム・ラフ段階での修正は<strong>1回まで無料</strong>です（ご希望はまとめてお伝えください）。<br>
             ・清書後の大幅な変更・仕様変更は追加料金をご相談します。<br>
             ・当方のミスによる修正は追加料金なしで対応いたします。<br>
             ・具体的な修正範囲や追加料金については、制作開始前に確認・合意いたします。<br>
-            <span style="font-family:'DM Mono',monospace;font-size:11px">One round of revisions is free at the rough/layout stage. Major changes after line art may incur additional fees. Corrections due to our error are always free. Specific revision scope and fees will be confirmed before work begins.</span>
+            <span style="font-family:'DM Mono',monospace;font-size:12.5px">One round of revisions is free at the rough/layout stage. Major changes after line art may incur additional fees. Corrections due to our error are always free. Specific revision scope and fees will be confirmed before work begins.</span>
           </div>
         </div>
       </div>
@@ -868,9 +852,9 @@
           <label class="radio-item"><input type="radio" name="usage_type" value="personal" required> 個人利用・SNS・配信（収益化チャンネル含む）<span class="en">Personal / SNS / Streaming (incl. monetized channels)</span></label>
           <label class="radio-item"><input type="radio" name="usage_type" value="commercial"> グッズ販売・広告などの商用利用（+3,000円〜・要相談）<span class="en">Commercial use — goods, ads, etc. (+¥3,000~ / quote upon request)</span></label>
         </div>
-        <div id="commercialNote" style="display:none; margin-top:10px; padding:12px 16px; background:#fff8f0; border:1px solid var(--accent-muted); border-left:3px solid var(--accent); font-size:12px; line-height:1.9; color:var(--text-muted);">
+        <div id="commercialNote" style="display:none; margin-top:10px; padding:12px 16px; background:#fff8f0; border:1px solid var(--accent-muted); border-left:3px solid var(--accent); font-size:13.5px; line-height:1.9; color:var(--text-muted);">
           ⚠ グッズ販売・広告などの商用利用には+3,000円〜の追加料金が発生します。使用用途・媒体をできるだけ詳しくご記入ください。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">Commercial use (goods, ads, etc.) incurs an additional +¥3,000 or more. Please describe your intended use and platform in detail.</span>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">Commercial use (goods, ads, etc.) incurs an additional +¥3,000 or more. Please describe your intended use and platform in detail.</span>
         </div>
       </div>
 
@@ -923,7 +907,7 @@
         <label class="field-label"><span class="ja">参考画像について</span><span class="en">Reference Images</span></label>
         <div style="background:#fff8f0; border:1px solid var(--accent-muted); border-left:3px solid var(--accent); padding:14px 18px; font-size:13px; line-height:1.9; color:var(--text-muted);">
           📎 参考画像は送信完了後に表示されるリンクよりお送りください（最大5点）。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">Reference images can be uploaded via the link shown after submission (up to 5 files).</span>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">Reference images can be uploaded via the link shown after submission (up to 5 files).</span>
         </div>
       </div>
       <div class="two-col">
@@ -954,16 +938,16 @@
     <!-- 05 同意 -->
     <div class="section">
       <div class="section-title">05 &nbsp; 送信前の確認 <span class="en">/ Final Confirmation</span></div>
-      <div class="policy-box" id="policyBox" style="max-height:120px; margin-bottom:16px">
+      <div class="policy-box" id="policyBox" style="margin-bottom:16px">
         本フォームに記載いただいた個人情報は、コミッション依頼への対応にのみ使用します。第三者への提供はいたしません。制作物は実績としてポートフォリオ・SNSに掲載する場合があります。<br>
-        <span style="font-family:'DM Mono',monospace;font-size:11px">Your personal information will only be used to process your commission inquiry and will not be shared with third parties. Finished works may be shared on my portfolio and SNS.</span>
+        <span style="font-family:'DM Mono',monospace;font-size:12.5px">Your personal information will only be used to process your commission inquiry and will not be shared with third parties. Finished works may be shared on my portfolio and SNS.</span>
       </div>
       <label class="consent-block">
         <input type="checkbox" name="agree_terms" required>
         <span class="consent-text">
           利用規約を確認し同意します。/ I agree to the terms above.<br>
           <strong style="color:var(--accent)">このフォームはお見積もり専用です。送信のみでは依頼確定・お支払いは発生しません。<br>
-          <span style="font-family:'DM Mono',monospace;font-size:11px">Submitting this form does not confirm your order or trigger any payment.</span></strong>
+          <span style="font-family:'DM Mono',monospace;font-size:12.5px">Submitting this form does not confirm your order or trigger any payment.</span></strong>
         </span>
       </label>
     </div>
@@ -973,7 +957,7 @@
       <div class="submit-note">
         送信後<strong>3営業日以内</strong>にメールにてお見積もりをご連絡いたします。/ I will reply within 3 business days.<br>
         ご不明な点はSNSのDMにてお問い合わせください。/ Feel free to DM me on SNS.<br><br>
-        <a href="https://bsky.app/profile/yuzuki-ryo.bsky.social" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-family:'DM Mono',monospace;font-size:12px;text-decoration:none;border:1px solid var(--accent-muted);padding:8px 16px;transition:background 0.2s;" onmouseover="this.style.background='#fff8f0'" onmouseout="this.style.background='transparent'">
+        <a href="https://bsky.app/profile/yuzuki-ryo.bsky.social" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-family:'DM Mono',monospace;font-size:13.5px;text-decoration:none;border:1px solid var(--accent-muted);padding:8px 16px;transition:background 0.2s;" onmouseover="this.style.background='#fff8f0'" onmouseout="this.style.background='transparent'">
           🦋 Bluesky DM → @yuzuki-ryo.bsky.social
         </a>
       </div>
@@ -998,7 +982,7 @@
     <div class="confirm-notice" id="confirmNotice">
       送信後<strong>3営業日以内</strong>にメールにてご連絡いたします。<br>
       この画面をスクリーンショットして保存しておくと便利です📸<br>
-      <span style="font-family:'DM Mono',monospace;font-size:11px">Feel free to screenshot this page for your records.</span>
+      <span style="font-family:'DM Mono',monospace;font-size:12.5px">Feel free to screenshot this page for your records.</span>
     </div>
   </div>
 </div>
@@ -1006,16 +990,16 @@
 <div class="success-overlay" id="successOverlay">
   <div class="success-icon">✓</div>
   <h2>送信しました</h2>
-  <p>お見積もりのご依頼ありがとうございます。<br>内容を確認のうえ、<strong>3営業日以内</strong>にメールにてご連絡いたします。<br><span style="font-family:'DM Mono',monospace;font-size:12px">Thank you! I'll be in touch within 3 business days.</span></p>
+  <p>お見積もりのご依頼ありがとうございます。<br>内容を確認のうえ、<strong>3営業日以内</strong>にメールにてご連絡いたします。<br><span style="font-family:'DM Mono',monospace;font-size:13.5px">Thank you! I'll be in touch within 3 business days.</span></p>
   <div id="successImageBlock" style="display:none; margin-top:20px; padding:16px 20px; background:#fff8f0; border:1px solid var(--accent-muted); border-left:3px solid var(--accent); text-align:left; font-size:13px; line-height:1.9; color:var(--text-muted); max-width:480px;">
     📎 参考画像がある方は下記フォームよりお送りください。ない方はそのまま画面を閉じてください。<br>
-    <span style="font-family:'DM Mono',monospace;font-size:11px">If you have reference images, please upload them below. If not, feel free to close this page.</span><br>
-    <a href="https://forms.gle/k9kghbZdk27beWTv8" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;color:var(--accent);font-family:'DM Mono',monospace;font-size:12px;text-decoration:none;border:1px solid var(--accent-muted);padding:6px 14px;">
+    <span style="font-family:'DM Mono',monospace;font-size:12.5px">If you have reference images, please upload them below. If not, feel free to close this page.</span><br>
+    <a href="https://forms.gle/k9kghbZdk27beWTv8" target="_blank" rel="noopener" style="display:inline-block;margin-top:8px;color:var(--accent);font-family:'DM Mono',monospace;font-size:13.5px;text-decoration:none;border:1px solid var(--accent-muted);padding:6px 14px;">
       📋 参考画像送付フォーム / Upload Reference Images →
     </a>
   </div>
   <div style="margin-top:16px;">
-    <a href="https://bsky.app/profile/yuzuki-ryo.bsky.social" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-family:'DM Mono',monospace;font-size:12px;text-decoration:none;border:1px solid var(--accent-muted);padding:8px 16px;">
+    <a href="https://bsky.app/profile/yuzuki-ryo.bsky.social" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-family:'DM Mono',monospace;font-size:13.5px;text-decoration:none;border:1px solid var(--accent-muted);padding:8px 16px;">
       🦋 Bluesky → @yuzuki-ryo.bsky.social
     </a>
   </div>
@@ -1182,10 +1166,10 @@
         if (isAssistant) {
           policyBox.innerHTML = '本フォームに記載いただいた個人情報は、漫画アシスタント業務のご依頼への対応にのみ使用します。第三者への提供はいたしません。<br>'
             + '<strong>未公開作品・制作中の原稿など、秘密保持が必要な情報は厳重に管理いたします。実績としての掲載・公開は、事前にご確認・合意した場合のみ行います。</strong><br>'
-            + '<span style="font-family:\'DM Mono\',monospace;font-size:11px">Your information will only be used for this inquiry. Confidentiality of unpublished works is strictly maintained. Works will only be posted publicly with prior consent.</span>';
+            + '<span style="font-family:\'DM Mono\',monospace;font-size:12.5px">Your information will only be used for this inquiry. Confidentiality of unpublished works is strictly maintained. Works will only be posted publicly with prior consent.</span>';
         } else {
           policyBox.innerHTML = '本フォームに記載いただいた個人情報は、コミッション依頼への対応にのみ使用します。第三者への提供はいたしません。制作物は実績としてポートフォリオ・SNSに掲載する場合があります。<br>'
-            + '<span style="font-family:\'DM Mono\',monospace;font-size:11px">Your personal information will only be used to process your commission inquiry and will not be shared with third parties. Finished works may be shared on my portfolio and SNS.</span>';
+            + '<span style="font-family:\'DM Mono\',monospace;font-size:12.5px">Your personal information will only be used to process your commission inquiry and will not be shared with third parties. Finished works may be shared on my portfolio and SNS.</span>';
         }
       }
     }
@@ -1387,9 +1371,9 @@
           + '<strong>・未公開作品・制作中の原稿は秘密保持の対象です。第三者への開示は一切行いません。</strong><br>'
           + '・実績としてのSNS掲載・公開は、事前に確認・合意した場合のみ行います。<br>'
           + '・詳細は打ち合わせの際にあらためてご確認いただけます。<br>'
-          + '<span style="font-family:\'DM Mono\',monospace;font-size:11px">Confidentiality of unpublished works is strictly maintained. Portfolio/SNS posting only with prior consent.</span>';
+          + '<span style="font-family:\'DM Mono\',monospace;font-size:12.5px">Confidentiality of unpublished works is strictly maintained. Portfolio/SNS posting only with prior consent.</span>';
       } else {
-        confirmNotice.innerHTML = '送信後<strong>3営業日以内</strong>にメールにてご連絡いたします。<br>この画面をスクリーンショットして保存しておくと便利です📸<br><span style="font-family:\'DM Mono\',monospace;font-size:11px">Feel free to screenshot this page for your records.</span>';
+        confirmNotice.innerHTML = '送信後<strong>3営業日以内</strong>にメールにてご連絡いたします。<br>この画面をスクリーンショットして保存しておくと便利です📸<br><span style="font-family:\'DM Mono\',monospace;font-size:12.5px">Feel free to screenshot this page for your records.</span>';
       }
     }
     document.getElementById('confirmOverlay').classList.add('show');
